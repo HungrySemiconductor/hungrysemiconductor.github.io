@@ -31,7 +31,7 @@ comments: true
 >
 >  DeepSeek-API-URL：`https://api.deepseek.com/anthropic`
 
-<img src="E:\Typora\Typora\coding-study\image-20260608100928811.png" alt="image-20260608100928811" style="zoom:50%;" />
+![image01](/img/2026-07-13/image01.png)
 
 # CC常用操作
 
@@ -69,7 +69,7 @@ comments: true
    >- **回滚操作**：`/rewind`（或者按两下Esc），回滚代码和对话、仅对话、仅代码、压缩指定时间段的上下文、退出
    >- **创建项目/全局 CLAUDE.md**：`/init` （类似于项目总结，在使用的过程中逐渐添加，让新开的claude快速了解整个项目）
    >  - 添加一个用于改进CC行为的claude.md文件，添加插件市场，下载该插件
-   >  - ![image-20260713165043416](E:\Typora\Typora\coding-study\image-20260713165043416.png)
+   >  - ![image02](/img/2026-07-13/image02.png)
    >  - 项目更新时同步更新claude.md：直接输入”请根据之前的对话，完善claude.md文档、记忆“
    >- **创建子Agent**：`/agent`
 
