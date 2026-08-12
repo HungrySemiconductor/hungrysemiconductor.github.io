@@ -10,7 +10,7 @@ order: 7
 
 ```console
 $ whoami
-Hongle_Fan		# I also use names Hungry_Semiconductor | Hungry_Pi | Ephina
+Hongle_Fan		# Ephina
 
 $ echo $LOCATION
 Beijing, China		# 39°54'31.49'' N, 116°15'2.15'' E
@@ -19,7 +19,7 @@ $ cat /proc/$(whoami)/education
     Status:  Postgraduate Student
 University:  University of Chinese Academy of Sciences
      Major:  Electronic and Information Engineering
-  Research:  Spatical Data Processing and Transmission
+  Research:  Solar Image Synthesis for Space Science Research
 
 $ env | grep LANG
 LANG=zh_CN.UTF-8	# Native
@@ -27,20 +27,22 @@ LANG=en_US.UTF-8	# Fluent
 LANG=fr_FR.UTF-8	# Basic
 
 $ ls -l ~/Skills
-drwxr--r-- 2 root root 2048 Mar 2022 C/C++
-drwxr--r-- 2 root root 4096 Aug 2023 Python
-lrwxrwxrwx 1 root root  512 Dec 2024 Git -> Version_Control
--rw-r--r-- 1 root root  256 Jul 2025 Linux Shell 
+drwxr--r-- 4 root root 4096 Aug 2023 Coding (C/C++/Python/Java)
+lrwxrwxrwx 1 root root  256 Dec 2024 Git
+-rw-r--r-- 1 root root  512 Jul 2024 Linux Shell
+drwxr--r-- 3 root root 2048 Oct 2025 DeepLearning (PyTorch/TensorFlow/Transformer)
+drwxr--r-- 4 root root 2048 Feb 2026 ImageGen (Diffusion/GAN/Flow/AutoRegressive)
+-rw-r--r-- 1 root root 1024 May 2026 Software Design Engineer (Mid-Level)
 
 $ cat ~/Hobbies.txt
-1. Reading (Sci-fi, biography)
-2. Running && Hiking	# wanna travel to the edge of the world/universe
-3. Daydreaming && Mental Wandering
+1. Reading && Writing (Sci-fi, biography)
+2. Running && Hiking
+3. Piano && Guitar
 4. ...
 
 $ website --version
-Version: 1.0		# Thanks to Chirpy Theme provided by cotes2020
-Last Update: Sep 2025	# Still growing
+Version: 2.0		# Thanks to Chirpy Theme provided by cotes2020
+Last Update: August 2026	# Still growing
 
 ```
 
